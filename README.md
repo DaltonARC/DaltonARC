@@ -190,11 +190,11 @@ Sistema de pedidos con panel de administración para un negocio de comida: catá
 ## 📌 Actividad reciente
 
 <!--START_SECTION:activity-->
-1. 🎉 Merged PR [#3](https://github.com/DaltonARC/stackrd-web/pull/3) in [DaltonARC/stackrd-web](https://github.com/DaltonARC/stackrd-web)
-2. 💪 Opened PR [#3](https://github.com/DaltonARC/stackrd-web/pull/3) in [DaltonARC/stackrd-web](https://github.com/DaltonARC/stackrd-web)
-3. 💪 Opened PR [#1](https://github.com/DaltonARC/stackrd-demo-la-percha/pull/1) in [DaltonARC/stackrd-demo-la-percha](https://github.com/DaltonARC/stackrd-demo-la-percha)
-4. 🎉 Merged PR [#2](https://github.com/DaltonARC/stackrd-web/pull/2) in [DaltonARC/stackrd-web](https://github.com/DaltonARC/stackrd-web)
-5. 💪 Opened PR [#2](https://github.com/DaltonARC/stackrd-web/pull/2) in [DaltonARC/stackrd-web](https://github.com/DaltonARC/stackrd-web)
+1. 💪 Opened PR [#2](https://github.com/DaltonARC/devquiz-rd/pull/2) in [DaltonARC/devquiz-rd](https://github.com/DaltonARC/devquiz-rd)
+2. 🎉 Merged PR [#1](https://github.com/DaltonARC/devquiz-rd/pull/1) in [DaltonARC/devquiz-rd](https://github.com/DaltonARC/devquiz-rd)
+3. 💪 Opened PR [#1](https://github.com/DaltonARC/devquiz-rd/pull/1) in [DaltonARC/devquiz-rd](https://github.com/DaltonARC/devquiz-rd)
+4. 🎉 Merged PR [#3](https://github.com/DaltonARC/stackrd-web/pull/3) in [DaltonARC/stackrd-web](https://github.com/DaltonARC/stackrd-web)
+5. 💪 Opened PR [#3](https://github.com/DaltonARC/stackrd-web/pull/3) in [DaltonARC/stackrd-web](https://github.com/DaltonARC/stackrd-web)
 <!--END_SECTION:activity-->
 
 <sub>Esta lista se actualiza sola cada 30 minutos con mis últimos eventos públicos en GitHub.</sub>
